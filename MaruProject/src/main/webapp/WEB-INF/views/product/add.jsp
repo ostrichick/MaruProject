@@ -66,11 +66,12 @@
                 분류
                 <select id="product_major_category" class="form-control" name="product_major_category">
                   <option value="">분류 선택</option>
-                  <option value="거실">거실</option>
-                  <option value="침실">침실</option>
-                  <option value="서재">서재</option>
-                  <option value="주방">주방</option>
-                  <option value="욕실">욕실</option>
+                  <option value="livingroom">거실</option>
+                  <option value="bedroom">침실</option>
+                  <option value="library">서재</option>
+                  <option value="kitchen">주방</option>
+                  <option value="bathroom">욕실</option>
+                  <option value="etcproduct">기타</option>
                 </select>
               </p>
             </div>
