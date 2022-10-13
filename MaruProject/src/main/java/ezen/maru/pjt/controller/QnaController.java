@@ -72,6 +72,16 @@ public class QnaController {
     insertService.writeQna(qnaVo);
   }
 
+  @PostMapping("/writeAnswer")
+  @ResponseBody
+  public void writeAnswer(HttpServletRequest req, QnaVo qnaVo) {
+    HttpSession session = req.getSession();
+    Optional<Object> optional_member_idx = Optional.ofNullable(session.getAttribute("member_idx"));
+    int member_idx = (int) optional_member_idx.get();
+    qnaVo.setMember_idx(member_idx);
+    insertService.writeAnswer(qnaVo);
+  }
+
   @PostMapping("/edit")
   @ResponseBody
   public void editQna(HttpServletRequest req, QnaVo qnaVo) {
